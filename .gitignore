@@ -1,0 +1,11 @@
+venv/
+.env
+
+credentials/
+outlook_token_cache.bin
+token.json
+
+__pycache__/
+*.pyc
+.vscode/
+.idea/
